@@ -1,0 +1,10 @@
+| 名 | 用过的编程语言 | qq号? |
+| ------------- | ------------- | -------------
+崛起的元宝	|	c python
+LVOVV	| 易
+Miko	| Python，略懂Java，略懂C，略懂易语言
+StephenZhang	| python	
+虚幻 	| C++
+💹 一颗小韭菜🍃 	| python
+四月一日	|c,c++,csharp,python,js,ts
+再见理想	|c cpp lua delphi 
