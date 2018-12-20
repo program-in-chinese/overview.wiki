@@ -18,4 +18,4 @@ StephenZhang	| python
 💹 一颗小韭菜🍃 	| python
 四月一日	|c,c++,csharp,python,js,ts
 再见理想	|c cpp lua delphi 
-吴烜 | Java JS Python PHP Scheme Delphi
+吴烜 | Java JS PHP Delphi Python Scheme C
