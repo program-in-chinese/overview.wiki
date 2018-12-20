@@ -1,5 +1,10 @@
 | 名 | 用过的编程语言 | qq号? |
 | ------------- | ------------- | -------------
+随风而逝 | ob-c c# erlang
+skywalker | Java
+陈随易 | js php python golang c
+みさか9982 | java。python。c。
+Y | java
 寸木 | 易语言 快手 C#  Go PHP 等
 落忧へ | ruby, php, js
 镜::影 | Java，C#，js，ts
@@ -13,4 +18,4 @@ StephenZhang	| python
 💹 一颗小韭菜🍃 	| python
 四月一日	|c,c++,csharp,python,js,ts
 再见理想	|c cpp lua delphi 
-吴烜 | Java JS Python
+吴烜 | Java JS Python PHP Scheme Delphi
