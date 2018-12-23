@@ -1,5 +1,6 @@
 | 名 | 用过的编程语言 | qq号? |
 | ------------- | ------------- | -------------
+律玉奈间 # sync failed | kotlin
 随风而逝 | ob-c c# erlang
 skywalker | Java
 陈随易 | js php python golang c
