@@ -23,7 +23,7 @@ Y | java
 落忧へ | ruby, php, js
 镜::影 | Java，C#，js，ts
 缘 | 易安卓
-中山华子 | c
+中山华子 | basic,.net,c#,java
 崛起的元宝	|	c python
 LVOVV	| 易
 Miko	| Python，略懂Java，略懂C，略懂易语言
