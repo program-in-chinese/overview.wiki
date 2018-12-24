@@ -1,5 +1,8 @@
 | 名 | 用过的编程语言 | qq号? |
 | ------------- | ------------- | -------------
+Leslie | c++，py，transact-SQL
+J O E♔ | Python在学  c#  php js
+Curry | c
 请月红 | 没用过程序证明系的
 Exception | java php c c++ 易语言etc...
 ''' ⃢・ ・ ⃢'''| idris
