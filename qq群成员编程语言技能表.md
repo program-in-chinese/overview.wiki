@@ -1,5 +1,12 @@
 | 名 | 用过的编程语言 | qq号? |
 | ------------- | ------------- | -------------
+没救了 | C++
+尜尜 | js
+wdtt | C++ Python PHP
+|             Z | c |
+淪険 | C
+Amnesia | matlab
+LemonHX | Ruby Rust Haskell
 律玉奈间 # sync failed | kotlin
 随风而逝 | ob-c c# erlang
 skywalker | Java
