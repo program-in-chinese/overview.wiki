@@ -8,7 +8,7 @@ Exception | java php c c++ 易语言etc...
 ''' ⃢・ ・ ⃢'''| idris
 没救了 | C++
 尜尜 | js
-wdtt | C++ Python PHP
+wdtt | C++ Python PHP MQL
 |             Z | c |
 淪険 | C
 Amnesia | matlab
@@ -29,7 +29,7 @@ LVOVV	| 易
 Miko	| Python，略懂Java，略懂C，略懂易语言
 StephenZhang	| python	
 虚幻 	| C++
-💹 一颗小韭菜🍃 	| python
+💹 一颗小韭菜🍃 	| python MQL
 四月一日	|c,c++,csharp,python,js,ts
 再见理想	|c cpp lua delphi 
 吴烜 | Java JS PHP Delphi Python Scheme C
