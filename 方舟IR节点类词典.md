@@ -41,7 +41,7 @@ RegassignNode | 寄存器赋值节点类
 GotoNode | 跳转节点类
 CondGotoNode | 条件跳转节点类 | brfalse, brtrue
 NaryStmtNode | ?? | return
-RangegotoNode | 范围跳转 | | "range" -- "There must be no gap in the constant integer values specified, and a match is guaranteed within the range of specified constant integer values"
+RangegotoNode | 范围跳转节点类 | | "range" -- "There must be no gap in the constant integer values specified, and a match is guaranteed within the range of specified constant integer values"
 | | | **调用操作符** |
 CallNode | | call, virtualcall, superclasscall, interfacecall, customcall, polymorphiccall, interfaceicall, virtualicall, callassigned, virtualcallassigned, superclasscallassigned, interfacecallassigned, customcallassigned, polymorphiccallassigned, interfaceicallassigned, virtualicallassigned
 ICallNode | | icall, icallassigned
