@@ -1,6 +1,14 @@
 
-| 英文 | 中文 | 对应操作(空则与英文命名去掉Node相同) |
-| ------------- | ------------- | -------------
+术语表
+
+| 英文 | 中文 |
+| ------------- | ------------- 
+opcode | 操作符 |
+goto | 跳转
+
+
+| 英文 | 中文 | 对应操作(空则与英文命名去掉Node相同) | 注
+| ------------- | ------------- | ------------- | -------------
 | |  | **存储存取声明(Notmmpl?)** |
 DassignNode | 直接赋值节点类, d=direct | dassign, maydassign
 IassignNode | 间接赋值节点类
@@ -20,20 +28,20 @@ BinaryStmtNode | 二元声明节点类 | assertge, assertlt
 | | | **存储存取操作符** |
 AddrofNode | 取址节点类 | dread, addrof
 IreadNode | 间接读取节点类 | iread, iaddrof
-SizeoftypeNode | |
-FieldsDistNode | |
+SizeoftypeNode | 类型大小节点类 |
+FieldsDistNode | [文档缺失](https://code.opensource.huaweicloud.com/HarmonyOS/OpenArkCompiler/issues/168) |
 | | | **N元表达式操作符** |
-ArrayNode | |
+ArrayNode | 数组节点类 |
 | | | **声明** |
 | | | **存储存取操作符** |
 IassignoffNode | 带偏移间接赋值节点类
-IassignFPoffNode |
-RegassignNode |
+IassignFPoffNode | ?? 
+RegassignNode | 寄存器赋值节点类
 | | | **扁平控制流操作符** |
-GotoNode |
-CondGotoNode | | brfalse, brtrue
-NaryStmtNode | | return
-RangegotoNode |
+GotoNode | 跳转节点类
+CondGotoNode | 条件跳转节点类 | brfalse, brtrue
+NaryStmtNode | ?? | return
+RangegotoNode | 范围跳转 | | "range" -- "There must be no gap in the constant integer values specified, and a match is guaranteed within the range of specified constant integer values"
 | | | **调用操作符** |
 CallNode | | call, virtualcall, superclasscall, interfacecall, customcall, polymorphiccall, interfaceicall, virtualicall, callassigned, virtualcallassigned, superclasscallassigned, interfacecallassigned, customcallassigned, polymorphiccallassigned, interfaceicallassigned, virtualicallassigned
 ICallNode | | icall, icallassigned
