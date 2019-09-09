@@ -1,0 +1,89 @@
+
+| 英文 | 中文 | 对应操作(空则与英文命名去掉Node相同) |
+| ------------- | ------------- | -------------
+| |  | **存储存取声明(Notmmpl?)** |
+DassignNode | 直接赋值节点类, d=direct | dassign, maydassign
+IassignNode | 间接赋值节点类
+||| **hierarchical控制流操作符** |
+BlockNode | 块节点类 |
+DoloopNode | |
+WhileStmtNode | While声明节点类 | dowhile, while
+IfStmtNode | If声明节点类 | if
+SwitchNode | Switch节点类 |
+MultiwayNode | 多路节点类 |
+ForeachelemNode | 遍历元素节点类 |
+| | | **其他操作符** |
+CommentNode | 注释节点类 |
+UnaryStmtNode | 一元声明节点类 | eval, free, assertnonnull
+BinaryStmtNode | 二元声明节点类 | assertge, assertlt
+| | | **表达式(Notmmpl?) |
+| | | **存储存取操作符** |
+AddrofNode | 取址节点类 | dread, addrof
+IreadNode | 间接读取节点类 | iread, iaddrof
+SizeoftypeNode | |
+FieldsDistNode | |
+| | | **N元表达式操作符** |
+ArrayNode | |
+| | | **声明** |
+| | | **存储存取操作符** |
+IassignoffNode | 带偏移间接赋值节点类
+IassignFPoffNode |
+RegassignNode |
+| | | **扁平控制流操作符** |
+GotoNode |
+CondGotoNode | | brfalse, brtrue
+NaryStmtNode | | return
+RangegotoNode |
+| | | **调用操作符** |
+CallNode | | call, virtualcall, superclasscall, interfacecall, customcall, polymorphiccall, interfaceicall, virtualicall, callassigned, virtualcallassigned, superclasscallassigned, interfacecallassigned, customcallassigned, polymorphiccallassigned, interfaceicallassigned, virtualicallassigned
+ICallNode | | icall, icallassigned
+IntrinsiccallNode | | intrinsiccall, intrinsiccallwithtype, xintrinsiccall,intrinsiccallassigned, intrinsiccallwithtypeassigned, xintrinsiccallassigned
+| | | **带普适初始化调用操作符** |
+CallinstantNode | | callinstant, callinstantassigned, virtualcallinstant, virtualcallinstantassigned, superclasscallinstant, superclasscallinstantassigned, interfacecallinstant, interfacecallinstantassigned
+| | | **异常处理** |
+JsTryNode | |
+TryNode | |
+UnaryStmtNode | | throw
+BaseNode | 基础节点类 | jscatch
+CatchNode |
+StmtNode | | finally, cleanuptry, endtry, retsub
+GotoNode | | gosub
+| | | **同步** |
+NaryStmtNode | | syncenter, syncexit
+UnaryStmtNode | | decref, incref, decrefreset
+| | | **路障(?barriers)** |
+StmtNode | | membaracquire, membarrelease, membarstoreload, membarstorestore
+| | | **其他操作符** |
+LabelNode |
+| | | **表达式** | 
+| |  | **存储存取指令** |
+IreadoffNode |
+IreadFPoffNode |
+RegreadNode |
+| | | **叶(?leaf)操作符** |
+AddroffuncNode |
+AddroflabelNode |
+ConstvalNode |
+ConststrNode |
+Conststr16Node |
+| | | **类型转换相关** |
+RetypeNode | 类型重置节点类 | retype
+TypeCvtNode | 类型转换节点类 | ceil, cvt, floor, round, trunc
+| | | **一元表达操作** | 
+UnaryNode | 一元节点类 | abs, bnot, lnot, neg, recip, sqrt, alloca, malloc
+ExtractbitsNode | 比特提取节点类 | sext, zext
+GCMallocNode | 自动回收内存分配节点类 | gcmalloc, gcpermalloc
+JarrayMallocNode | Java数组内存分配节点类 | gcmallocjarray, gcpermallocjarray
+ResolveFuncNode | | resolveinterfacefunc, resolvevirtualfunc
+| | | **二元表达操作** | 
+BinaryNode | | add, sub, mul, div, rem, asr, lshr, shl, max, min, band, bior, bxor, CG_array_elem_add, land, lior, cand, cior
+CompareNode | | eq, ge, gt, le, lt, ne, cmp, cmpl, cmpg
+| | | **三元表达操作** | 
+TernaryNode | | select
+| | | **N元表达式操作符** |
+IntrinsicopNode | | intrinsicop, intrinsicopwithtype
+| |  | **其他表达式操作符** |
+ExtractbitsNode | 比特提取节点类 | 
+DepositbitsNode | 
+| |  | **不在`opcodes.def`中的其他节点类** |
+DreadNode | 直接读取节点类, 等价于`AddrofNode`
