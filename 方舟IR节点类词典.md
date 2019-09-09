@@ -6,7 +6,7 @@ DassignNode | 直接赋值节点类, d=direct | dassign, maydassign
 IassignNode | 间接赋值节点类
 ||| **hierarchical控制流操作符** |
 BlockNode | 块节点类 |
-DoloopNode | |
+DoloopNode | ?? |
 WhileStmtNode | While声明节点类 | dowhile, while
 IfStmtNode | If声明节点类 | if
 SwitchNode | Switch节点类 |
@@ -16,7 +16,7 @@ ForeachelemNode | 遍历元素节点类 |
 CommentNode | 注释节点类 |
 UnaryStmtNode | 一元声明节点类 | eval, free, assertnonnull
 BinaryStmtNode | 二元声明节点类 | assertge, assertlt
-| | | **表达式(Notmmpl?) |
+| | | **表达式(Notmmpl?)** |
 | | | **存储存取操作符** |
 AddrofNode | 取址节点类 | dread, addrof
 IreadNode | 间接读取节点类 | iread, iaddrof
