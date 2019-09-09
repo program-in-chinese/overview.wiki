@@ -50,25 +50,25 @@ IntrinsiccallNode | ?? | intrinsiccall, intrinsiccallwithtype, xintrinsiccall,in
 | | | **带普适实例化调用操作符** |
 CallinstantNode | 实例化调用节点类 | callinstant, callinstantassigned, virtualcallinstant, virtualcallinstantassigned, superclasscallinstant, superclasscallinstantassigned, interfacecallinstant, interfacecallinstantassigned
 | | | **异常处理** |
-JsTryNode | |
-TryNode | |
+JsTryNode | 文档缺失 |
+TryNode | Try节点类 |
 UnaryStmtNode |一元声明节点类 | throw
 BaseNode | 基础节点类 | jscatch
-CatchNode |
-StmtNode | | finally, cleanuptry, endtry, retsub
-GotoNode | | gosub
+CatchNode | Catch节点类 |
+StmtNode | 声明节点类(编译有误, 暂不重命名) | finally, cleanuptry, endtry, retsub
+GotoNode | 跳转节点类 | gosub
 | | | **同步** |
 NaryStmtNode | ?? | syncenter, syncexit
 UnaryStmtNode | 一元声明节点类 | decref, incref, decrefreset
 | | | **路障(?barriers)** |
-StmtNode | | membaracquire, membarrelease, membarstoreload, membarstorestore
+StmtNode | [见上] | membaracquire, membarrelease, membarstoreload, membarstorestore
 | | | **其他操作符** |
-LabelNode |
+LabelNode | 标记节点类
 | | | **表达式** | 
 | |  | **存储存取指令** |
-IreadoffNode |
-IreadFPoffNode |
-RegreadNode |
+IreadoffNode |带偏移间接读取节点类
+IreadFPoffNode | ??
+RegreadNode |寄存器读取节点类
 | | | **叶(?leaf)操作符** |
 AddroffuncNode |
 AddroflabelNode |
@@ -88,7 +88,7 @@ ResolveFuncNode | | resolveinterfacefunc, resolvevirtualfunc
 BinaryNode | | add, sub, mul, div, rem, asr, lshr, shl, max, min, band, bior, bxor, CG_array_elem_add, land, lior, cand, cior
 CompareNode | | eq, ge, gt, le, lt, ne, cmp, cmpl, cmpg
 | | | **三元表达操作** | 
-TernaryNode | | select
+TernaryNode | 三元节点类 | select
 | | | **N元表达式操作符** |
 IntrinsicopNode | | intrinsicop, intrinsicopwithtype
 | |  | **其他表达式操作符** |
