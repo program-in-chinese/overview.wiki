@@ -5,6 +5,7 @@
 | ------------- | ------------- 
 opcode | 操作符 |
 goto | 跳转
+intrinsic | ??
 
 
 | 英文 | 中文 | 对应操作(空则与英文命名去掉Node相同) | 注
@@ -43,22 +44,22 @@ CondGotoNode | 条件跳转节点类 | brfalse, brtrue
 NaryStmtNode | ?? | return
 RangegotoNode | 范围跳转节点类 | | "range" -- "There must be no gap in the constant integer values specified, and a match is guaranteed within the range of specified constant integer values"
 | | | **调用操作符** |
-CallNode | | call, virtualcall, superclasscall, interfacecall, customcall, polymorphiccall, interfaceicall, virtualicall, callassigned, virtualcallassigned, superclasscallassigned, interfacecallassigned, customcallassigned, polymorphiccallassigned, interfaceicallassigned, virtualicallassigned
-ICallNode | | icall, icallassigned
-IntrinsiccallNode | | intrinsiccall, intrinsiccallwithtype, xintrinsiccall,intrinsiccallassigned, intrinsiccallwithtypeassigned, xintrinsiccallassigned
-| | | **带普适初始化调用操作符** |
-CallinstantNode | | callinstant, callinstantassigned, virtualcallinstant, virtualcallinstantassigned, superclasscallinstant, superclasscallinstantassigned, interfacecallinstant, interfacecallinstantassigned
+CallNode | 调用节点类 | call, virtualcall, superclasscall, interfacecall, customcall, polymorphiccall, interfaceicall, virtualicall, callassigned, virtualcallassigned, superclasscallassigned, interfacecallassigned, customcallassigned, polymorphiccallassigned, interfaceicallassigned, virtualicallassigned
+ICallNode | 间接调用节点类 | icall, icallassigned
+IntrinsiccallNode | ?? | intrinsiccall, intrinsiccallwithtype, xintrinsiccall,intrinsiccallassigned, intrinsiccallwithtypeassigned, xintrinsiccallassigned
+| | | **带普适实例化调用操作符** |
+CallinstantNode | 实例化调用节点类 | callinstant, callinstantassigned, virtualcallinstant, virtualcallinstantassigned, superclasscallinstant, superclasscallinstantassigned, interfacecallinstant, interfacecallinstantassigned
 | | | **异常处理** |
 JsTryNode | |
 TryNode | |
-UnaryStmtNode | | throw
+UnaryStmtNode |一元声明节点类 | throw
 BaseNode | 基础节点类 | jscatch
 CatchNode |
 StmtNode | | finally, cleanuptry, endtry, retsub
 GotoNode | | gosub
 | | | **同步** |
-NaryStmtNode | | syncenter, syncexit
-UnaryStmtNode | | decref, incref, decrefreset
+NaryStmtNode | ?? | syncenter, syncexit
+UnaryStmtNode | 一元声明节点类 | decref, incref, decrefreset
 | | | **路障(?barriers)** |
 StmtNode | | membaracquire, membarrelease, membarstoreload, membarstorestore
 | | | **其他操作符** |
