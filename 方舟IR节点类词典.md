@@ -1,10 +1,10 @@
 
-术语表(出现多次的用词)
+### 术语表(出现多次的用词)
 
-| 英文 | 中文 |
-| ------------- | ------------- 
-前缀 D- = direct | 直接
-I- = indirect | 间接
+| 英文 | 中文 | 参考
+| ------------- | ------------- | ------------- 
+前缀 D- =  | 直接 | direct
+I- | 间接 | indirect
 opcode | 操作符 |
 goto | 跳转
 label | 标记
@@ -12,10 +12,11 @@ addof | 取址
 call | 调用
 bit | 比特
 const | 常量
-FP = frame pointer | 帧址
-intrinsic | ??
+FP | 帧址 | frame pointer
+intrinsic | ?? | <intrinsic> indicates an intrinsic function that has no side effect whose return value depends only on the arguments (a pure function)
 Nary | ??
 
+### 操作符的对应节点类
 
 | 英文 | 中文 | 对应操作(空则与英文命名去掉Node相同) | 注
 | ------------- | ------------- | ------------- | -------------
