@@ -64,7 +64,7 @@ TryNode | Try节点类 |
 UnaryStmtNode |一元声明节点类 | throw
 BaseNode | 基础节点类 | jscatch
 CatchNode | Catch节点类 |
-StmtNode | 声明节点类(编译有误, 暂不重命名) | finally, cleanuptry, endtry, retsub
+StmtNode | 声明节点类(编译有误 "undefined reference to", 暂不重命名) | finally, cleanuptry, endtry, retsub
 GotoNode | 跳转节点类 | gosub
 | | | **同步** |
 NaryStmtNode | ?? | syncenter, syncexit
