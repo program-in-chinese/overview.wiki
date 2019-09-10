@@ -6,6 +6,10 @@
 opcode | 操作符 |
 goto | 跳转
 intrinsic | ??
+label | 标记
+addof | 取址
+Intrinsic | ??
+call | 调用
 
 
 | 英文 | 中文 | 对应操作(空则与英文命名去掉Node相同) | 注
@@ -70,8 +74,8 @@ IreadoffNode |带偏移间接读取节点类
 IreadFPoffNode | ??
 RegreadNode |寄存器读取节点类
 | | | **叶(?leaf)操作符** |
-AddroffuncNode |
-AddroflabelNode |
+AddroffuncNode | 函数取址节点类
+AddroflabelNode | 标记取址节点类
 ConstvalNode |
 ConststrNode |
 Conststr16Node |
@@ -85,8 +89,8 @@ GCMallocNode | 自动回收内存分配节点类 | gcmalloc, gcpermalloc
 JarrayMallocNode | Java数组内存分配节点类 | gcmallocjarray, gcpermallocjarray
 ResolveFuncNode | | resolveinterfacefunc, resolvevirtualfunc
 | | | **二元表达操作** | 
-BinaryNode | | add, sub, mul, div, rem, asr, lshr, shl, max, min, band, bior, bxor, CG_array_elem_add, land, lior, cand, cior
-CompareNode | | eq, ge, gt, le, lt, ne, cmp, cmpl, cmpg
+BinaryNode | 二元节点类 | add, sub, mul, div, rem, asr, lshr, shl, max, min, band, bior, bxor, CG_array_elem_add, land, lior, cand, cior
+CompareNode | 比较节点类 | eq, ge, gt, le, lt, ne, cmp, cmpl, cmpg
 | | | **三元表达操作** | 
 TernaryNode | 三元节点类 | select
 | | | **N元表达式操作符** |
