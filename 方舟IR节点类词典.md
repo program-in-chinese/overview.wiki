@@ -1,25 +1,30 @@
 
-术语表
+术语表(出现多次的用词)
 
 | 英文 | 中文 |
 | ------------- | ------------- 
+前缀 D- = direct | 直接
+I- = indirect | 间接
 opcode | 操作符 |
 goto | 跳转
-intrinsic | ??
 label | 标记
 addof | 取址
-Intrinsic | ??
 call | 调用
+bit | 比特
+const | 常量
+FP = frame pointer | 帧址
+intrinsic | ??
+Nary | ??
 
 
 | 英文 | 中文 | 对应操作(空则与英文命名去掉Node相同) | 注
 | ------------- | ------------- | ------------- | -------------
 | |  | **存储存取声明(Notmmpl?)** |
-DassignNode | 直接赋值节点类, d=direct | dassign, maydassign
+DassignNode | 直接赋值节点类 | dassign, maydassign
 IassignNode | 间接赋值节点类
 ||| **hierarchical控制流操作符** |
 BlockNode | 块节点类 |
-DoloopNode | ?? |
+DoloopNode | 循环节点类 |
 WhileStmtNode | While声明节点类 | dowhile, while
 IfStmtNode | If声明节点类 | if
 SwitchNode | Switch节点类 |
@@ -40,7 +45,7 @@ ArrayNode | 数组节点类 |
 | | | **声明** |
 | | | **存储存取操作符** |
 IassignoffNode | 带偏移间接赋值节点类
-IassignFPoffNode | ?? 
+IassignFPoffNode | 帧址带偏移间接赋值节点类
 RegassignNode | 寄存器赋值节点类
 | | | **扁平控制流操作符** |
 GotoNode | 跳转节点类
@@ -71,14 +76,14 @@ LabelNode | 标记节点类
 | | | **表达式** | 
 | |  | **存储存取指令** |
 IreadoffNode |带偏移间接读取节点类
-IreadFPoffNode | ??
+IreadFPoffNode | 帧址带偏移间接读取节点类
 RegreadNode |寄存器读取节点类
 | | | **叶(?leaf)操作符** |
 AddroffuncNode | 函数取址节点类
 AddroflabelNode | 标记取址节点类
-ConstvalNode |
-ConststrNode |
-Conststr16Node |
+ConstvalNode | 常量值节点类
+ConststrNode | 常量字符串节点类
+Conststr16Node | 常量16字符串节点类
 | | | **类型转换相关** |
 RetypeNode | 类型重置节点类 | retype
 TypeCvtNode | 类型转换节点类 | ceil, cvt, floor, round, trunc
@@ -87,16 +92,16 @@ UnaryNode | 一元节点类 | abs, bnot, lnot, neg, recip, sqrt, alloca, malloc
 ExtractbitsNode | 比特提取节点类 | sext, zext
 GCMallocNode | 自动回收内存分配节点类 | gcmalloc, gcpermalloc
 JarrayMallocNode | Java数组内存分配节点类 | gcmallocjarray, gcpermallocjarray
-ResolveFuncNode | | resolveinterfacefunc, resolvevirtualfunc
+ResolveFuncNode | 文档缺失 | resolveinterfacefunc, resolvevirtualfunc
 | | | **二元表达操作** | 
 BinaryNode | 二元节点类 | add, sub, mul, div, rem, asr, lshr, shl, max, min, band, bior, bxor, CG_array_elem_add, land, lior, cand, cior
 CompareNode | 比较节点类 | eq, ge, gt, le, lt, ne, cmp, cmpl, cmpg
 | | | **三元表达操作** | 
 TernaryNode | 三元节点类 | select
 | | | **N元表达式操作符** |
-IntrinsicopNode | | intrinsicop, intrinsicopwithtype
+IntrinsicopNode | ?? | intrinsicop, intrinsicopwithtype
 | |  | **其他表达式操作符** |
 ExtractbitsNode | 比特提取节点类 | 
-DepositbitsNode | 
+DepositbitsNode | 比特放置节点类
 | |  | **不在`opcodes.def`中的其他节点类** |
 DreadNode | 直接读取节点类, 等价于`AddrofNode`
