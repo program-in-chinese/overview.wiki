@@ -27,12 +27,15 @@
 ### 云台(补完中)
 | 中文说明 | 英文API | 参数 | 返回值
 | ------------- | ------------- | ------------- | ------------- 
-[启用/禁用速度杆量](#启用/禁用速度杆量) | gimbal_ctrl.[enable/disable] _stick_overlay()
+[启用/禁用速度杆量](#启用禁用速度杆量) | gimbal_ctrl.[enable/disable] _stick_overlay()
 
 ### 发射器(因为个人暂不用, 最后补上)
 
 ### 智能
-[视觉控制.启用/禁用识别](#视觉控制.启用/禁用识别) | vision_ctrl.[enable/disable] _detection(function) | (enum) vision_detection_ [marker/pose/car/people/line]
+
+| 中文说明 | 英文API | 参数 | 返回值
+| ------------- | ------------- | ------------- | ------------- 
+[视觉控制.启用/禁用识别](#视觉控制启用禁用识别) | vision_ctrl.[enable/disable] _detection(function) | (enum) vision_detection_ [marker/pose/car/people/line]
 
 ## 详细说明
 ### 系统
