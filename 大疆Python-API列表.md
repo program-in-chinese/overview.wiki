@@ -13,11 +13,11 @@
 [取本地时间](#取本地时间) | tools.get_localtime(time) | (enum) localtime_ [year/month/day/hour/minute/second] | time(int)
 [取开动时间](#取开动时间) | tools.get_unixtime() | | time (float)
 
-### 灯效
+### 灯效(补完中)
 | 中文说明 | 英文API | 参数 | 返回值
 | ------------- | ------------- | ------------- | ------------- 
-设置指定位置LED灯的闪烁频率，2Hz 即每秒闪烁 2 次 | led_ctrl.set_flash(armor_enum, frequency) | armor_enum(enum): armor_ [all/bottom_front/bottom_back/bottom_left/bottom_right/top_left/top_right]; frequency(int): [1, 10] |
-控制底盘指定位置LED灯的颜色和灯效：1) 常亮，LED 灯保持点亮状态 2) 熄灭，LED 灯关闭 3) 呼吸，LED 灯明暗变化（由暗变亮再变暗） 4) 闪烁，LED 灯以一定频率闪烁 | led_ctrl.set_bottom_led(armor_enum, r, g, b, led_effect_enum) | armor_enum(enum): armor_bottom_ [all/front/back/left/right];  r(int): [0, 255]; g(int): [0, 255]; b(int): [0, 255]; led_effect_enum(enum): effect_ [always_on/always_off/breath/flash]
+[设置闪烁](#设置闪烁) | led_ctrl.set_flash(armor_enum, frequency) | armor_enum(enum): armor_ [all/bottom_front/bottom_back/bottom_left/bottom_right/top_left/top_right]; frequency(int): [1, 10] |
+[设置底盘LED](#设置底盘LED) | led_ctrl.set_bottom_led(armor_enum, r, g, b, led_effect_enum) | armor_enum(enum): armor_bottom_ [all/front/back/left/right];  r(int): [0, 255]; g(int): [0, 255]; b(int): [0, 255]; led_effect_enum(enum): effect_ [always_on/always_off/breath/flash]
 
 ## 说明
 ### 系统
@@ -41,3 +41,14 @@
 
 #### 取开动时间
 信息类: 机器人启动时刻至今的时间间隔，返回累计的秒数，1）机器人的启动时刻是指上电时刻。2）如果机器人在断电后重启，会重新累计时间戳
+
+### 灯效
+#### 设置闪烁
+设置指定位置LED灯的闪烁频率，2Hz 即每秒闪烁 2 次
+
+#### 设置底盘LED
+控制底盘指定位置LED灯的颜色和灯效：
+- 常亮，LED 灯保持点亮状态
+- 熄灭，LED 灯关闭
+- 呼吸，LED 灯明暗变化（由暗变亮再变暗）
+- 闪烁，LED 灯以一定频率闪烁
