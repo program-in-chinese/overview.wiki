@@ -8,10 +8,10 @@
 [设置模式](#设置模式) | robot.set_mode(mode) | (enum) robot_mode_ [gimbal_follow/chassis_follow/free] |
 [控制计时器](#控制计时器) | tools.timer_ctrl(behavior) | (enum) timer_ [start/stop/reset] | 
 [设置放大倍数](#设置放大倍数) | media_ctrl.zoom_value_update(value) | (int): [1, 4]
-[取计时器值](#取计时器值) | tools.timer_current() | | time_stamp(float)
-[取运行时间](#取运行时间) | tools.run_time_of_program() | | time (float)
-[取本地时间](#取本地时间) | tools.get_localtime(time) | (enum) localtime_ [year/month/day/hour/minute/second] | time(int)
-[取开动时间](#取开动时间) | tools.get_unixtime() | | time (float)
+[取计时器值](#取计时器值) | tools.timer_current() | | (float)
+[取运行时间](#取运行时间) | tools.run_time_of_program() | | (float)
+[取本地时间](#取本地时间) | tools.get_localtime(time) | (enum) localtime_ [year/month/day/hour/minute/second] | (int)
+[取开动时间](#取开动时间) | tools.get_unixtime() | | (float)
 
 ### 二. 灯效(补完中)
 | 中文说明 | 英文API | 参数 | 返回值
