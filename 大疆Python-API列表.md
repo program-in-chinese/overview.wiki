@@ -19,7 +19,12 @@
 [设置闪烁](#设置闪烁) | led_ctrl.set_flash(armor_enum, frequency) | armor_enum(enum): armor_ [all/bottom_front/bottom_back/bottom_left/bottom_right/top_left/top_right]; frequency(int): [1, 10] |
 [设置底盘LED](#设置底盘LED) | led_ctrl.set_bottom_led(armor_enum, r, g, b, led_effect_enum) | armor_enum(enum): armor_bottom_ [all/front/back/left/right];  r(int): [0, 255]; g(int): [0, 255]; b(int): [0, 255]; led_effect_enum(enum): effect_ [always_on/always_off/breath/flash]
 
-## 说明
+### 底盘(补完中)
+| 中文说明 | 英文API | 参数 | 返回值
+| ------------- | ------------- | ------------- | ------------- 
+[设置PWM值](#设置PWM值) | chassis_ctrl.set_pwm_value(pwm_port_enum, output_percent) | pwm_port_enum(enum): pwm [_all/1/2/3/4/5/6]; output_percent(int): [0, 100] |
+
+## 详细说明
 ### 系统
 #### 设置模式
 设置整机运动
@@ -52,3 +57,16 @@
 - 熄灭，LED 灯关闭
 - 呼吸，LED 灯明暗变化（由暗变亮再变暗）
 - 闪烁，LED 灯以一定频率闪烁
+
+### 底盘
+
+#### 设置PWM值
+设置 PWM 输出百分比，数值越大，在某一周期内高电平的持续时间越长。该 PWM 基础频率为50Hz（灯的亮灭、舵机转动）
+**注意：**
+1. PWM 口位于底盘控制模块上，拿开底盘后侧的透明盖板即可看到。从上至下共6个 PWM 口。
+2. PWM 又称脉冲宽度调制，控制的是某一周期内高电平的持续时间，现广泛应用于LED 灯、舵机等的控制上。
+3. 上电后，PWM 接口默认输出7.5%占空比的信号，每次程序运行结束后，也会恢复默认的输出信号。
+4. 对灯条来说，PWM 输出百分比范围为0%~100%，0意味着灯最暗，100意味着灯最亮。
+5. 对舵机来说，PWM 输出百分比范围为2.5% ~ 12.5%。因为大部分舵机的控制脉冲频率为50 Hz，控制周期为20 ms，可调节角度-90 °~ 90°对应的高电平脉宽为0.5 ms ~ 2.5 ms， 因此舵机占空比的控制范围便是0.5/20~2.5/20，即2.5% ~ 12.5%。
+
+玩家们可以根据自己想要控制的旋转角度设置舵机 PWM 的输出百分比。
