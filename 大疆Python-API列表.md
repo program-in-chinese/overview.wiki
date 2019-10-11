@@ -2,7 +2,7 @@
 
 注: 所有enum类型都在`rm_define`中. 调用时应如此使用: `rm_define.robot_mode_free`
 
-### 系统
+### 一. 系统
 | 中文说明 | 英文API | 参数 | 返回值
 | ------------- | ------------- | ------------- | ------------- 
 [设置模式](#设置模式) | robot.set_mode(mode) | (enum) robot_mode_ [gimbal_follow/chassis_follow/free] |
@@ -13,32 +13,32 @@
 [取本地时间](#取本地时间) | tools.get_localtime(time) | (enum) localtime_ [year/month/day/hour/minute/second] | time(int)
 [取开动时间](#取开动时间) | tools.get_unixtime() | | time (float)
 
-### 灯效(补完中)
+### 二. 灯效(补完中)
 | 中文说明 | 英文API | 参数 | 返回值
 | ------------- | ------------- | ------------- | ------------- 
 [设置闪烁](#设置闪烁) | led_ctrl.set_flash(armor_enum, frequency) | armor_enum(enum): armor_ [all/bottom_front/bottom_back/bottom_left/bottom_right/top_left/top_right]; frequency(int): [1, 10] |
 [设置底盘LED](#设置底盘LED) | led_ctrl.set_bottom_led(armor_enum, r, g, b, led_effect_enum) | armor_enum(enum): armor_bottom_ [all/front/back/left/right];  r(int): [0, 255]; g(int): [0, 255]; b(int): [0, 255]; led_effect_enum(enum): effect_ [always_on/always_off/breath/flash]
 
-### 底盘(补完中)
+### 三. 底盘(补完中)
 | 中文说明 | 英文API | 参数 | 返回值
 | ------------- | ------------- | ------------- | ------------- 
 [设置PWM值](#设置PWM值) | chassis_ctrl.set_pwm_value(pwm_port_enum, output_percent) | pwm_port_enum(enum): pwm [_all/1/2/3/4/5/6]; output_percent(int): [0, 100] |
 
-### 云台(补完中)
+### 四. 云台(补完中)
 | 中文说明 | 英文API | 参数 | 返回值
 | ------------- | ------------- | ------------- | ------------- 
 [启用/禁用速度杆量](#启用禁用速度杆量) | gimbal_ctrl.[enable/disable] _stick_overlay()
 
-### 发射器(因为个人暂不用, 最后补上)
+### 五. 发射器(因为个人暂不用, 最后补上)
 
-### 智能
+### 六. 智能
 
 | 中文说明 | 英文API | 参数 | 返回值
 | ------------- | ------------- | ------------- | ------------- 
 [视觉控制.启用/禁用识别](#视觉控制启用禁用识别) | vision_ctrl.[enable/disable] _detection(function) | (enum) vision_detection_ [marker/pose/car/people/line]
 
 ## 详细说明
-### 系统
+### 1. 系统
 #### 设置模式
 设置整机运动
 
@@ -60,7 +60,7 @@
 #### 取开动时间
 信息类: 机器人启动时刻至今的时间间隔，返回累计的秒数，1）机器人的启动时刻是指上电时刻。2）如果机器人在断电后重启，会重新累计时间戳
 
-### 灯效
+### 2. 灯效
 #### 设置闪烁
 设置指定位置LED灯的闪烁频率，2Hz 即每秒闪烁 2 次
 
@@ -71,7 +71,7 @@
 - 呼吸，LED 灯明暗变化（由暗变亮再变暗）
 - 闪烁，LED 灯以一定频率闪烁
 
-### 底盘
+### 3. 底盘
 
 #### 设置PWM值
 设置 PWM 输出百分比，数值越大，在某一周期内高电平的持续时间越长。该 PWM 基础频率为50Hz（灯的亮灭、舵机转动）
@@ -84,14 +84,14 @@
 
 玩家们可以根据自己想要控制的旋转角度设置舵机 PWM 的输出百分比。
 
-### 云台
+### 4. 云台
 
 #### 启用/禁用速度杆量
 开启或关闭云台速度杆量叠加
 
-### 发射器
+### 5. 发射器
 
-### 智能
+### 6. 智能
 #### 视觉控制.启用/禁用识别
 开启或关闭 RoboMaster S1 对视觉标签、姿势、同类S1机器人、行人、线的视觉识别功能
 
