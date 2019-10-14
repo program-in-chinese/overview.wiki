@@ -24,6 +24,7 @@
 | ------------- | ------------- | ------------- | ------------- 
 [设置PWM值](#设置PWM值) | chassis_ctrl.set_pwm_value(pwm_port_enum, output_percent) | pwm_port_enum(enum): pwm [_all/1/2/3/4/5/6]; output_percent(int): [0, 100] |
 [底盘控制.启用/禁用速度杆量](#底盘控制启用禁用速度杆量) | chassis_ctrl.[enable/disable] _stick_overlay()
+[取姿态角](#取姿态角) | chassis_ctrl.get_attitude(attitude) | (enum): chassis_ [yaw/pitch/roll] | degree(float)
 
 ### 四. 云台(补完中)
 | 中文说明 | 英文API | 参数 | 返回值
@@ -94,6 +95,9 @@
 3. 速度杆量叠加是将底盘在程序中的速度与摇杆速度相加。
 
 在程序中设置底盘以 0.5m/s 向前平移，同时我们将杆量推满， 开启底盘速度杆量叠加后，机器人就会将两种控制数据“叠加”， 最终机器人将以（0.5+1*当前最大向前速度）m/s的速率向前平移。
+
+#### 取姿态角
+信息类（变量型数据）: 以上电时刻底盘位置为基准，获取底盘当前在航向轴、俯仰轴或翻滚轴上的姿态角值
 
 ### 四. 云台
 
